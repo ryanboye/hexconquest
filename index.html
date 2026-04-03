@@ -207,6 +207,8 @@
     #leaderboard { max-height: 100px; overflow-y: auto; -webkit-overflow-scrolling: touch; touch-action: pan-y; }
     .panel { touch-action: pan-y; }
   }
+  #rules-modal.visible { opacity: 1 !important; pointer-events: auto !important; }
+  #rules-btn:hover { background: #3f3f46 !important; color: #e4e4e7 !important; }
 </style>
 </head>
 <body>
@@ -251,9 +253,6 @@
     <p>Grey triangle hexes are impassable — no units can move through them.</p>
   </div>
 </div>
-<style>
-  #rules-modal.visible { opacity: 1; pointer-events: auto; }
-</style>
 <main>
   <div id="canvas-wrap">
     <canvas id="hex-canvas"></canvas>
